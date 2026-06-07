@@ -1,0 +1,16 @@
+# Modèles entraînés (trop lourds pour git)
+model/
+model_medical/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# HuggingFace cache local
+*.bin
+*.safetensors
+
+# macOS
+.DS_Store
